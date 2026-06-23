@@ -15,13 +15,13 @@
   file: sources.yaml
 - id: doi:10.1109/TMI.2026.3664940
   title: 'Harmonizing Generalization and Specialization: Uncertainty-Informed Collaborative
-    Learning for Semi-supervised Medical Image Segmentation'
+    Learning for Semi-Supervised Medical Image Segmentation'
   authors:
   - Wenjing Lu
   - Yi Hong
   - Yang Yang
   publisher: IEEE Transactions on Medical Imaging
-  date: '2026-01-01'
+  date: '2026-06-01'
   link: https://doi.org/hbs2t2
   plugin: sources.py
   file: sources.yaml
